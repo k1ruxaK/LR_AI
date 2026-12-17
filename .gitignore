@@ -1,0 +1,8 @@
+.env
+__pycache__/
+*.py[cod]
+*.sqlite3*
+/vault/
+/vault-console/
+/demo-run/
+.obsidian/
